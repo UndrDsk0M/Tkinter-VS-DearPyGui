@@ -17,3 +17,7 @@ dear pygui (external font(no coloring)
 
 tkinter 
 ![image](https://github.com/UndrDsk0M/Tkinter-VS-DearPyGui/assets/166233908/0e27f33d-39f1-4298-b68d-5227442347cc)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
